@@ -1,6 +1,6 @@
 # ArchaeoProspections DevLab
 
-Independent, mobile-friendly research software project directory. The initial catalogue contains three public GitHub repositories, described from their README documentation on 12 December 2026. Browser-app links and executable availability need checking on the live sites. Illustrations are schematic, not measured data.
+Independent, mobile-friendly research software project directory. The initial catalogue contains three public GitHub repositories, described from their README documentation on 12 December 2026. Browser-app links and executable availability need checking on the live sites. Illustrations are schematic except the supplied Sonar Volume Studio application screenshot.
 
 ## Publish on GitHub Pages
 
