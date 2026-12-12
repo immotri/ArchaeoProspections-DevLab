@@ -1,0 +1,34 @@
+{
+  "version": "0.3.0",
+  "platform": "Linux/offscreen Qt/software rendering",
+  "independent_shapefile_reader": "PyShp 2.3.1",
+  "individual_and_combined_shapefiles_read": true,
+  "checker_visualised_swaths": 6,
+  "quadratic_gui_before_after_rendered": true,
+  "interactive_per_line_qc_rendered": true,
+  "native_windows": "not executed",
+  "real_Mondsee": "not supplied",
+  "synthetic_holdout": {
+    "before": {
+      "n": 1900,
+      "median": 0.11517812499999991,
+      "rmse": 0.2435702919729427,
+      "mae": 0.21478266447368424,
+      "nmad": 0.2612433862499998,
+      "p95_abs": 0.43415718749999843
+    },
+    "after": {
+      "n": 1900,
+      "median": -2.510686296541831e-05,
+      "rmse": 0.0005201545000513787,
+      "mae": 0.00041832541671440435,
+      "nmad": 0.0005333479413315422,
+      "p95_abs": 0.001012161875478705
+    }
+  },
+  "automated_tests": 53,
+  "failures": 0,
+  "errors": 0,
+  "full_original_point_gui_verified": true,
+  "test_seconds": 3.886
+}

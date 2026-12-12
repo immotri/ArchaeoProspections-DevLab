@@ -1,0 +1,18 @@
+{
+  "version": "0.4.0",
+  "platform": "Linux/offscreen Qt",
+  "synthetic": true,
+  "section_length_m": 38.0,
+  "corridor_width_m": 0.5,
+  "original_soundings": 912,
+  "after_soundings": 912,
+  "swaths": 3,
+  "shared_line_in_map_and_both_comparison_maps": true,
+  "paired_original_soundings_in_main_and_qc_dialog": true,
+  "native_windows": "not executed",
+  "automated_tests": 59,
+  "failures": 0,
+  "errors": 0,
+  "qt_shutdown": "clean",
+  "test_seconds": 5.641
+}

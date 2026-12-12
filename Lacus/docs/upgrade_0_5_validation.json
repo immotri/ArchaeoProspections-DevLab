@@ -1,0 +1,43 @@
+{
+  "application": "Lacus MBES Studio",
+  "version": "0.5.0",
+  "generated_utc": "2026-11-26T22:39:41.665481+00:00",
+  "automated_tests": {
+    "tests": 65,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "process_exit_code": 0,
+    "seconds": 8.478,
+    "qt_platform": "offscreen",
+    "renderer": "software",
+    "gui_lifetime_checked": true
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "laspy": "2.7.0",
+    "lazrs": "0.8.0",
+    "pyproj": "3.8.0",
+    "rasterio": "1.5.2",
+    "PySide6": "6.12.0",
+    "pyqtgraph": "0.14.0",
+    "reportlab": "4.4.9",
+    "pillow": "13.0.0",
+    "pypdf": "6.21.4"
+  },
+  "dependency_consistency": "pip check: No broken requirements found",
+  "example_pdf": {
+    "filename": "Lacus_Example_Processing_Report.pdf",
+    "pages": 11,
+    "embedded_images": 14,
+    "bytes": 871236,
+    "sha256": "93e7e4f5e4fef4f9f90945146284b62de41f88497e9d64d94506ae54b37d699b",
+    "synthetic_only": true,
+    "visual_review": "All pages rendered/reviewed; final contact-marker revision inspected at full page size."
+  },
+  "native_windows_installation_and_runtime": "not run; Linux development environment",
+  "representative_real_mbes_inputs": "not supplied; synthetic fixtures used",
+  "memory_limits": "Map illustrations bounded per figure. ReportLab retains compressed PDF resources until save; large contact catalogues increase document memory.",
+  "history_limits": "Only recorded events and existing saved solver stages can be reported. Older or external unrecorded work cannot be reconstructed."
+}

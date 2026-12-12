@@ -1,0 +1,127 @@
+{
+  "version": "0.3.0",
+  "synthetic": true,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "cpu_count": 9,
+  "observations": 92160,
+  "swaths": 3,
+  "spacing_m": 0.25,
+  "import_index_seconds": 0.1389448130000801,
+  "quadratic_solve_seconds": 0.049537806999978784,
+  "weighted_grid_seconds": 0.014463787000067896,
+  "geometry_cold_seconds": 0.0594665559999612,
+  "geometry_warm_seconds": 0.003842867000003025,
+  "geometry_soundings_per_second": 1549778.6688716281,
+  "shapefile_export_seconds": 0.009831222000002526,
+  "shapefile_paths": [
+    "/workspace/scratch/5fc264d40e85/validation03/shapefiles/0001_SYNTHETIC_smile_01.shp",
+    "/workspace/scratch/5fc264d40e85/validation03/shapefiles/0002_SYNTHETIC_smile_02.shp",
+    "/workspace/scratch/5fc264d40e85/validation03/shapefiles/0003_SYNTHETIC_smile_03.shp",
+    "/workspace/scratch/5fc264d40e85/validation03/shapefiles/all_swaths.shp"
+  ],
+  "holdout": {
+    "before": {
+      "n": 1900,
+      "median": 0.11517812499999991,
+      "rmse": 0.2435702919729427,
+      "mae": 0.21478266447368424,
+      "nmad": 0.2612433862499998,
+      "p95_abs": 0.43415718749999843
+    },
+    "after": {
+      "n": 1900,
+      "median": -2.510686296541831e-05,
+      "rmse": 0.0005201545000513787,
+      "mae": 0.00041832541671440435,
+      "nmad": 0.0005333479413315422,
+      "p95_abs": 0.001012161875478705
+    }
+  },
+  "parameters": {
+    "1": {
+      "coordinate": "angle",
+      "units": "degrees",
+      "knots": [
+        0.0
+      ],
+      "coefficients": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fixed": true,
+      "domain": [
+        -47.699999999999996,
+        47.699999999999996
+      ],
+      "along_kind": "ping",
+      "bias": 0.0,
+      "sx": 0.0,
+      "sy": 0.0,
+      "x0": 0.0,
+      "y0": 0.0
+    },
+    "2": {
+      "coordinate": "angle",
+      "units": "degrees",
+      "knots": [
+        0.0
+      ],
+      "coefficients": [
+        [
+          -9.002566126045718e-05,
+          -0.0012004082352586115,
+          -0.1099748179098603
+        ]
+      ],
+      "fixed": false,
+      "domain": [
+        -47.699999999999996,
+        47.699999999999996
+      ],
+      "along_kind": "ping",
+      "bias": -0.1099748179098603,
+      "sx": 0.0,
+      "sy": 0.0,
+      "x0": 0.0,
+      "y0": 0.0
+    },
+    "3": {
+      "coordinate": "angle",
+      "units": "degrees",
+      "knots": [
+        0.0
+      ],
+      "coefficients": [
+        [
+          5.501437014428906e-05,
+          0.0015000478158873737,
+          0.08000087654763643
+        ]
+      ],
+      "fixed": false,
+      "domain": [
+        -48.654999999999994,
+        48.654999999999994
+      ],
+      "along_kind": "ping",
+      "bias": 0.08000087654763643,
+      "sx": 0.0,
+      "sy": 0.0,
+      "x0": 0.0,
+      "y0": 0.0
+    }
+  },
+  "safe_to_apply": true,
+  "pile_relief_m": 0.6998618677997825,
+  "wreck_relief_m": 0.4000196769456945,
+  "truth_pile_relief_m": 0.7,
+  "truth_wreck_relief_m": 0.4,
+  "corrected_target_p99_error_m": 0.003866672415576001,
+  "peak_process_rss_bytes": 124801024,
+  "total_working_disk_bytes": 17905621,
+  "boundary": "Small synthetic fixture only. No real Mondsee/SeaBat data, 330-swath quadratic network, native Windows or GPU benchmark was run."
+}

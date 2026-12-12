@@ -1,0 +1,60 @@
+{
+  "label": "SYNTHETIC benchmark; geometry/count scaling only, not real Mondsee performance",
+  "swaths": 330,
+  "observations": 5940000,
+  "bounds": [
+    400000.0,
+    5300000.0,
+    403984.0,
+    5303500.0
+  ],
+  "bounding_area_km2": 13.944,
+  "sounding_spacing": {
+    "across_metres": 2.117647058823529,
+    "along_metres": 3.5035035035035036,
+    "interpretation": "Much sparser than a high-resolution MBES survey. Representative real-density benchmarking remains outstanding."
+  },
+  "correction": "Known injected quadratic error removed from native FAU angles; no solver performance/accuracy claim in this benchmark",
+  "timings": {
+    "generation_seconds": 0.3463369569972201,
+    "ingestion_index_seconds": 14.575966203999542,
+    "header_review_seconds": 0.19401202100016235,
+    "position_diagnostics_seconds": 0.0469974870002261,
+    "corrected_overview_cold_seconds": 3.7068823630002044,
+    "direct_uncached_quadratic_map_seconds": 6.246999103000235,
+    "corrected_overview_warm_seconds": 0.061361068000223895,
+    "roi_0_5m_cold_seconds": 0.13124643199989805,
+    "roi_0_5m_warm_seconds": 0.02383952299987868,
+    "numeric_geotiff_with_coverage_and_overviews_seconds": 0.12440754599992943
+  },
+  "overview_resolution": 8.0,
+  "overview_shape": [
+    438,
+    499
+  ],
+  "overview_occupied_pixels": 218562,
+  "max_cached_direct_elevation_difference_m": 0.0,
+  "warm_overview_raw_grid_calls": 0,
+  "warm_overview_cache": {
+    "hits": 9,
+    "misses": 0,
+    "key": "32be175dfd8efb771b5c2a071d113796",
+    "all_observations": true
+  },
+  "roi_shape": [
+    128,
+    128
+  ],
+  "measured_peak_rss_bytes": 225906688,
+  "configured_working_budget_mib": 512,
+  "raw_point_bytes": 297000000,
+  "map_cache_bytes": 2575013,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "logical_cpus": 9,
+  "host_memory_bytes": 10451427328,
+  "blocked_source_previews": 0,
+  "native_windows": "not run",
+  "gpu_or_fps": "not exercised",
+  "opals": "not installed; no comparative execution"
+}

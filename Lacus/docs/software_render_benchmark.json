@@ -1,0 +1,11 @@
+{
+  "platform": "Linux offscreen Qt / software renderer",
+  "display_points": 50000,
+  "viewport_pixels": [
+    1248,
+    460
+  ],
+  "median_fps": 79.30127959950994,
+  "p95_frame_seconds": 0.015702635300203837,
+  "note": "CPU rendering only, 35 redraws; native Windows/OpenGL not tested"
+}

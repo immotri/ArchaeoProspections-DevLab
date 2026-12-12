@@ -1,0 +1,19 @@
+# Local environments and build outputs
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+# Keep source survey files and processing projects out of the public code tree
+*.las
+*.laz
+*.fau
+*.fau1
+*.fu2
+*.odm
+*.sqlite*
+*.bin
+writer.lock
+sample_project/

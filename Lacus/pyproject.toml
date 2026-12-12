@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lacus-mbes-studio"
+version = "0.6.0"
+description = "Local MBES bathymetry, global relative swath adjustment and archaeological contacts"
+requires-python = ">=3.11,<3.14"
+dependencies = ["numpy>=2,<3", "scipy>=1.13,<2", "laspy[lazrs]>=2.5,<3", "pyproj>=3.6,<4", "rasterio>=1.3,<2", "PySide6>=6.7,<7", "pyqtgraph>=0.13,<0.15", "PyOpenGL>=3.1,<4", "psutil>=5.9,<8", "reportlab>=4.4,<5", "pillow>=11,<14"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pyinstaller>=6,<7", "pypdf>=6,<7"]
+
+[project.scripts]
+lacus-mbes = "lacus.cli:main"
+lacus-swath-checker = "lacus.checker_gui:launch"
+
+[tool.setuptools.packages.find]
+include = ["lacus*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

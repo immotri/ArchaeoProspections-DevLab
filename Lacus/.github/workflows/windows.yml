@@ -1,0 +1,30 @@
+name: Windows validation and packaging
+on:
+  workflow_dispatch:
+  push:
+    paths: ['lacus/**', 'tests/**', 'pyproject.toml', 'app.py', 'swath_checker.py', '.github/workflows/windows.yml']
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    env:
+      QT_QPA_PLATFORM: offscreen
+      LACUS_SOFTWARE_RENDERER: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - run: python -m pip install -c requirements-tested.txt -e '.[dev]'
+      - run: python -m pip check
+      - run: python -m pytest -q
+      - run: python -m PyInstaller --noconfirm --clean --onedir --windowed --name Lacus --collect-all pyqtgraph --collect-all pyproj --collect-all rasterio --collect-all laspy --collect-all reportlab --collect-all PIL --hidden-import lazrs --hidden-import OpenGL app.py
+      - run: python -m PyInstaller --noconfirm --clean --onedir --windowed --name LacusSwathChecker --collect-all pyqtgraph --collect-all pyproj --collect-all rasterio --collect-all laspy --collect-all reportlab --collect-all PIL --hidden-import lazrs --hidden-import OpenGL swath_checker.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lacus-Windows-x64-unverified-desktop-package
+          path: |
+            dist/Lacus/
+            dist/LacusSwathChecker/

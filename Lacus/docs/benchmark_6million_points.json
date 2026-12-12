@@ -1,0 +1,67 @@
+{
+  "label": "SYNTHETIC BENCHMARK \u2014 not Mondsee or any measured lake survey",
+  "swaths": 2,
+  "observations": 6000000,
+  "extent_metres": [
+    400000.0,
+    5300000.0,
+    400119.5,
+    5300035.999
+  ],
+  "extent_area_m2": 4301.880499980412,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "logical_cpus": 9,
+  "physical_memory_bytes": 10451423232,
+  "configured_working_budget_mb": 256,
+  "measured_process_peak_rss_bytes": 183103488,
+  "raw_cache_bytes": 300000000,
+  "total_project_bytes": 708161860,
+  "timings": {
+    "generate_seconds": 0.9497780050000983,
+    "import_and_index_seconds": 6.745262255999933,
+    "global_adjustment_seconds": 0.015582299000016064,
+    "display_frame_seconds": 0.011095331999968039,
+    "display_sample_seconds": 0.038243991999934224,
+    "full_resolution_geotiff_seconds": 0.459485081999901
+  },
+  "total_seconds": 8.219560968000224,
+  "display_points": 98363,
+  "display_resolution": 2,
+  "holdout": {
+    "before": {
+      "n": 104,
+      "median": -0.07626377171282783,
+      "rmse": 0.07626363688427154,
+      "nmad": 0.0002043164554442022,
+      "p95_abs": 0.07653180370131203
+    },
+    "after": {
+      "n": 104,
+      "median": 1.0947610861872237e-06,
+      "rmse": 0.00017403006367929598,
+      "nmad": 0.0002043164554442022,
+      "p95_abs": 0.0003178021289391292
+    }
+  },
+  "safe_to_apply": true,
+  "meets_tolerance": true,
+  "max_known_bias_error_metres": 2.073630531451709e-07,
+  "connected_components": [
+    [
+      1,
+      2
+    ]
+  ],
+  "reference_swaths": [
+    1
+  ],
+  "warnings": [
+    "Relative alignment only: reference swaths define the datum; absolute accuracy is not established.",
+    "Holdout uses separate spatial blocks of the same surveys, not independent survey control."
+  ],
+  "max_known_relative_bias_error_metres": 2.073630531451709e-07,
+  "opals": "not installed; comparative benchmark not run",
+  "windows": "not run",
+  "gpu": "not exercised"
+}

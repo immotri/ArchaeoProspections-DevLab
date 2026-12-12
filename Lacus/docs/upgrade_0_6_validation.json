@@ -1,0 +1,94 @@
+{
+  "version": "0.6.0",
+  "generated_utc": "2026-11-27T04:31:22.019092+00:00",
+  "automated_tests": {
+    "tests": 77,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "process_exit_code": 0,
+    "seconds": 12.818,
+    "junit": "upgrade_0_6_tests.xml",
+    "platform": "Linux, Qt offscreen, software renderer"
+  },
+  "subsequent_gui_and_map_tests": {
+    "tests": 15,
+    "failures": 0,
+    "process_exit_code": 0,
+    "purpose": "Final visible button labels, correction information and full GUI/map workflow after the full suite"
+  },
+  "dependencies": {
+    "lacus-mbes-studio": "0.5.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "laspy": "2.7.0",
+    "lazrs": "0.8.0",
+    "pyproj": "3.8.0",
+    "rasterio": "1.5.2",
+    "PySide6": "6.12.0",
+    "pyqtgraph": "0.14.0",
+    "reportlab": "4.4.9",
+    "pillow": "13.0.0"
+  },
+  "dependency_consistency": "pip check: No broken requirements found",
+  "benchmarks": {
+    "file": "benchmark_maps_0_6.json",
+    "harness": "scripts/benchmark_maps.py",
+    "harness_sha256": "8a8430973f5962d51fc0ae3b837d68b2a7ecbfda500816f7bb4e99f5e99fcb23",
+    "synthetic_only": true,
+    "observations": 5940000,
+    "swaths": 330,
+    "bounding_area_km2": 13.944,
+    "warm_raw_grid_calls": 0,
+    "max_cached_direct_elevation_difference_m": 0.0
+  },
+  "visual_review": {
+    "source": "Actual offscreen Qt widgets with synthetic data",
+    "reviewed": [
+      "workspace_0_6.png",
+      "coordinate_review_0_6.png",
+      "export_0_6.png",
+      "contact_form_0_6.png"
+    ],
+    "desktop_sizes": [
+      [
+        1440,
+        920
+      ],
+      [
+        1366,
+        800
+      ]
+    ],
+    "map_pixels": [
+      1145,
+      581
+    ],
+    "smaller_map_pixels": [
+      1071,
+      461
+    ]
+  },
+  "processing_workers": {
+    "normal": 1,
+    "additional_cache_only_renderer": 1,
+    "additional_planned_array_reserve_mib": 64,
+    "source_scans_in_cache_only_renderer": false
+  },
+  "implemented": [
+    "Batch header/sample coordinate review and justified CRS-label overrides",
+    "Source-coordinate repair preview and undo",
+    "Observed-data multiresolution map tiles with source/model identity",
+    "Map-first GUI and automatic zoom detail",
+    "Cache-only map browsing during background processing",
+    "Tiled target-map search, independent analysis pixel size and paged review history",
+    "Named areas of interest",
+    "Typed contact measurements",
+    "One-band styled/numeric exports, support masks and overview levels"
+  ],
+  "native_windows_validation": "Not run; Windows setup/build configuration supplied",
+  "real_high_density_mondsee": "Not supplied; count/extent benchmark uses coarse synthetic sounding spacing and known injected corrections",
+  "gpu_or_fps": "Not benchmarked",
+  "opals": "Not installed; earlier official-module assessment and comparative plan remain explicitly unrun",
+  "point_data_in_archive": false
+}

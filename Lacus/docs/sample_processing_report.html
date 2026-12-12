@@ -1,0 +1,801 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Lacus processing report</title>
+    <style>body{font:15px system-ui;color:#17324a;max-width:1100px;margin:45px auto;padding:20px;background:#f5f9fc}h1{color:#087d7c}table{border-collapse:collapse;width:100%;font-size:13px}td,th{border:1px solid #c9dae5;padding:9px;text-align:left;overflow-wrap:anywhere}pre{white-space:pre-wrap;background:#e6eff6;padding:15px}.badge{background:#d7f1eb;padding:12px;border-radius:8px}</style>
+    <h1>LACUS · Processing and interpretation report</h1><p>Synthetic lake • piles &amp; wreck · generated 2026-11-25T21:50:02.310461+00:00</p>
+    <div class="badge">Relative object-space alignment. Absolute hydrographic accuracy is not established by overlap agreement.</div>
+    <h2>Project reference</h2><pre>{
+  &quot;name&quot;: &quot;Synthetic lake \u2022 piles &amp; wreck&quot;,
+  &quot;crs&quot;: &quot;EPSG:32633&quot;,
+  &quot;vertical_datum&quot;: &quot;Synthetic local elevation; no real-world survey datum&quot;,
+  &quot;tile_size&quot;: 64,
+  &quot;qc_cell&quot;: 1,
+  &quot;chunk_points&quot;: 250000,
+  &quot;memory_budget_mb&quot;: 512,
+  &quot;display_points&quot;: 100000,
+  &quot;schema&quot;: 2
+}</pre>
+    <h2>Source lineage</h2><p>Original bytes retained as immutable snapshots. Rejected observations remain flagged. Display levels do not set export resolution.</p>
+    <table><tr><th>Line</th><th>Source</th><th>Observations</th><th>SHA-256</th></tr><tr><td>1</td><td>SYNTHETIC_line_01</td><td>45,000</td><td>d83d290985c26d55e2404f72b799c8e16016e35eb841c8252dad0b8b196ce8f1</td></tr><tr><td>2</td><td>SYNTHETIC_line_02</td><td>45,000</td><td>e9777f0dd673198543f36bb1ee5519f16bfc6f92c4635c5307d19a5539e85476</td></tr><tr><td>3</td><td>SYNTHETIC_line_03</td><td>45,000</td><td>35b8b8e2431bfa4a29dab6a84bd17cfc36b63a1a1959725e06ee10843d1cdc3c</td></tr><tr><td>4</td><td>SYNTHETIC_line_04</td><td>45,000</td><td>4f4cc00b91fa762707ad63e930930354263101d5ecdb01b0fe6a8f5fd2919521</td></tr><tr><td>5</td><td>SYNTHETIC_line_05</td><td>45,000</td><td>eb330137796631cb7abb83c1f7b40d4a63bb925c190a0c3e5b7ba063e584ae78</td></tr><tr><td>6</td><td>SYNTHETIC_line_06</td><td>45,000</td><td>ffda81b45ab6dfeb50efe32ca9fe14b202a9dca422b5e6375b6540c4bb2fd80e</td></tr></table>
+    <h2>Spatial holdout validation</h2><table><tr><th>Overlap</th><th>Before RMSE (m)</th><th>After RMSE (m)</th><th>After P95 |residual| (m)</th></tr><tr><td>1 ↔ 2</td><td>0.17994</td><td>0.00502</td><td>0.01005</td></tr><tr><td>1 ↔ 3</td><td>0.12029</td><td>0.00600</td><td>0.01153</td></tr><tr><td>2 ↔ 3</td><td>0.30025</td><td>0.00497</td><td>0.00960</td></tr><tr><td>2 ↔ 4</td><td>0.09029</td><td>0.00545</td><td>0.01000</td></tr><tr><td>3 ↔ 4</td><td>0.39035</td><td>0.00508</td><td>0.01001</td></tr><tr><td>3 ↔ 5</td><td>0.04013</td><td>0.00499</td><td>0.00874</td></tr><tr><td>4 ↔ 5</td><td>0.35022</td><td>0.00479</td><td>0.00912</td></tr><tr><td>4 ↔ 6</td><td>0.17052</td><td>0.00507</td><td>0.01141</td></tr><tr><td>5 ↔ 6</td><td>0.17968</td><td>0.00494</td><td>0.00996</td></tr></table><p>Relative alignment only: reference swaths define the datum; absolute accuracy is not established. | Holdout uses separate spatial blocks of the same surveys, not independent survey control.</p><h2>Contacts</h2><pre>[
+  {
+    &quot;id&quot;: &quot;4398455c-7d63-46bf-8cf1-8a102b6127e6&quot;,
+    &quot;sid&quot;: 2,
+    &quot;point_index&quot;: 26159,
+    &quot;x&quot;: 400063.8,
+    &quot;y&quot;: 5300037.0,
+    &quot;z&quot;: -23.744,
+    &quot;interpretation&quot;: &quot;Synthetic pile candidate&quot;,
+    &quot;confidence&quot;: &quot;Possible&quot;,
+    &quot;notes&quot;: &quot;Generated feature; not a real archaeological observation.&quot;,
+    &quot;dimensions&quot;: &quot;{}&quot;,
+    &quot;reviewer&quot;: &quot;Demo&quot;,
+    &quot;created&quot;: &quot;2026-11-25T21:50:01.162559+00:00&quot;,
+    &quot;view&quot;: &quot;{}&quot;,
+    &quot;solution_id&quot;: &quot;raw&quot;,
+    &quot;needs_review&quot;: 0
+  }
+]</pre>
+    <h2>Adjustment parameters and safeguards</h2><pre>{
+  &quot;version&quot;: 1,
+  &quot;created&quot;: &quot;2026-11-25T21:50:01.071440+00:00&quot;,
+  &quot;project_root&quot;: &quot;/workspace/scratch/5fc264d40e85/validation/release_demo&quot;,
+  &quot;swath_ids&quot;: [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  &quot;model&quot;: &quot;bias&quot;,
+  &quot;options&quot;: {
+    &quot;model&quot;: &quot;bias&quot;,
+    &quot;min_points&quot;: 6,
+    &quot;max_roughness&quot;: 0.15,
+    &quot;max_slope_degrees&quot;: 30.0,
+    &quot;max_pair_difference&quot;: 5.0,
+    &quot;min_train&quot;: 30,
+    &quot;min_holdout&quot;: 10,
+    &quot;samples_per_pair&quot;: 2048,
+    &quot;max_observations&quot;: 500000,
+    &quot;holdout_block&quot;: 8,
+    &quot;max_correction&quot;: 2.0,
+    &quot;max_tilt&quot;: 0.005,
+    &quot;tolerance&quot;: 0.05,
+    &quot;max_iterations&quot;: 20,
+    &quot;anchor_ids&quot;: []
+  },
+  &quot;corrections&quot;: {
+    &quot;1&quot;: {
+      &quot;bias&quot;: 0.0,
+      &quot;sx&quot;: 0.0,
+      &quot;sy&quot;: 0.0,
+      &quot;x0&quot;: 400100.0,
+      &quot;y0&quot;: 5300018.0,
+      &quot;fixed&quot;: true
+    },
+    &quot;2&quot;: {
+      &quot;bias&quot;: -0.1799849634979073,
+      &quot;sx&quot;: 0.0,
+      &quot;sy&quot;: 0.0,
+      &quot;x0&quot;: 400100.0,
+      &quot;y0&quot;: 5300034.0,
+      &quot;fixed&quot;: false
+    },
+    &quot;3&quot;: {
+      &quot;bias&quot;: 0.11998657103137855,
+      &quot;sx&quot;: 0.0,
+      &quot;sy&quot;: 0.0,
+      &quot;x0&quot;: 400100.0,
+      &quot;y0&quot;: 5300050.0,
+      &quot;fixed&quot;: false
+    },
+    &quot;4&quot;: {
+      &quot;bias&quot;: -0.2699577018517576,
+      &quot;sx&quot;: 0.0,
+      &quot;sy&quot;: 0.0,
+      &quot;x0&quot;: 400100.0,
+      &quot;y0&quot;: 5300066.0,
+      &quot;fixed&quot;: false
+    },
+    &quot;5&quot;: {
+      &quot;bias&quot;: 0.07995878354295285,
+      &quot;sx&quot;: 0.0,
+      &quot;sy&quot;: 0.0,
+      &quot;x0&quot;: 400100.0,
+      &quot;y0&quot;: 5300082.0,
+      &quot;fixed&quot;: false
+    },
+    &quot;6&quot;: {
+      &quot;bias&quot;: -0.09999465891672976,
+      &quot;sx&quot;: 0.0,
+      &quot;sy&quot;: 0.0,
+      &quot;x0&quot;: 400100.0,
+      &quot;y0&quot;: 5300098.0,
+      &quot;fixed&quot;: false
+    }
+  },
+  &quot;components&quot;: [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  ],
+  &quot;anchors&quot;: [
+    1
+  ],
+  &quot;rejected_pairs&quot;: [],
+  &quot;iterations&quot;: 6,
+  &quot;rank_ratio&quot;: 0.04396024989566518,
+  &quot;weighting&quot;: &quot;Empirical local-plane scatter with a 0.01 m modelling floor; not instrument TPU or absolute accuracy.&quot;,
+  &quot;excluded_patches&quot;: [],
+  &quot;pairs&quot;: [
+    {
+      &quot;i&quot;: 1,
+      &quot;j&quot;: 2,
+      &quot;training&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 1638,
+          &quot;median&quot;: -0.17994791666527732,
+          &quot;rmse&quot;: 0.18012147827882036,
+          &quot;nmad&quot;: 0.005153064579952513,
+          &quot;p95_abs&quot;: 0.18866666666804424
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 1638,
+          &quot;median&quot;: 3.7046832629977766e-05,
+          &quot;rmse&quot;: 0.005180217845356082,
+          &quot;nmad&quot;: 0.005153064579952513,
+          &quot;p95_abs&quot;: 0.01046017832891423
+        }
+      },
+      &quot;holdout&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 410,
+          &quot;median&quot;: -0.18019444444302835,
+          &quot;rmse&quot;: 0.17994144181246483,
+          &quot;nmad&quot;: 0.004941999997764823,
+          &quot;p95_abs&quot;: 0.18813680555516274
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 410,
+          &quot;median&quot;: -0.00020948094512104887,
+          &quot;rmse&quot;: 0.005015640540575915,
+          &quot;nmad&quot;: 0.004941999997764823,
+          &quot;p95_abs&quot;: 0.010048505168369188
+        }
+      }
+    },
+    {
+      &quot;i&quot;: 1,
+      &quot;j&quot;: 3,
+      &quot;training&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 480,
+          &quot;median&quot;: 0.11991666666762413,
+          &quot;rmse&quot;: 0.12021085587430498,
+          &quot;nmad&quot;: 0.004787562497941417,
+          &quot;p95_abs&quot;: 0.12839791666736478
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 480,
+          &quot;median&quot;: -6.990436375442499e-05,
+          &quot;rmse&quot;: 0.004877698760942161,
+          &quot;nmad&quot;: 0.004787562497941417,
+          &quot;p95_abs&quot;: 0.009176455595747778
+        }
+      },
+      &quot;holdout&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 120,
+          &quot;median&quot;: 0.12029861111219553,
+          &quot;rmse&quot;: 0.12029160258065812,
+          &quot;nmad&quot;: 0.005528862507036236,
+          &quot;p95_abs&quot;: 0.1310354166651191
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 120,
+          &quot;median&quot;: 0.00031204008081697765,
+          &quot;rmse&quot;: 0.005995719358093066,
+          &quot;nmad&quot;: 0.005528862507036236,
+          &quot;p95_abs&quot;: 0.011530836080519878
+        }
+      }
+    },
+    {
+      &quot;i&quot;: 2,
+      &quot;j&quot;: 3,
+      &quot;training&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 1638,
+          &quot;median&quot;: 0.3001111111106809,
+          &quot;rmse&quot;: 0.3000621247177853,
+          &quot;nmad&quot;: 0.004777266666555748,
+          &quot;p95_abs&quot;: 0.3077770833383228
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 1638,
+          &quot;median&quot;: 0.00013957658139504558,
+          &quot;rmse&quot;: 0.004928467189329195,
+          &quot;nmad&quot;: 0.004777266666555748,
+          &quot;p95_abs&quot;: 0.00951075713694082
+        }
+      },
+      &quot;holdout&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 410,
+          &quot;median&quot;: 0.3000694444444676,
+          &quot;rmse&quot;: 0.3002481448294842,
+          &quot;nmad&quot;: 0.004555906250022192,
+          &quot;p95_abs&quot;: 0.30806527778304477
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 410,
+          &quot;median&quot;: 9.790991518174308e-05,
+          &quot;rmse&quot;: 0.00497122779539548,
+          &quot;nmad&quot;: 0.004555906250022192,
+          &quot;p95_abs&quot;: 0.009600278452186091
+        }
+      }
+    },
+    {
+      &quot;i&quot;: 2,
+      &quot;j&quot;: 4,
+      &quot;training&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 444,
+          &quot;median&quot;: -0.09053124999732098,
+          &quot;rmse&quot;: 0.09021053193139185,
+          &quot;nmad&quot;: 0.005034662501665667,
+          &quot;p95_abs&quot;: 0.09832708333293887
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 444,
+          &quot;median&quot;: -0.0005585116434706494,
+          &quot;rmse&quot;: 0.005234832073471776,
+          &quot;nmad&quot;: 0.005034662501665667,
+          &quot;p95_abs&quot;: 0.010772208155943984
+        }
+      },
+      &quot;holdout&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 142,
+          &quot;median&quot;: -0.08992361111043579,
+          &quot;rmse&quot;: 0.0902933539947675,
+          &quot;nmad&quot;: 0.005436200000435924,
+          &quot;p95_abs&quot;: 0.09890625001152653
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 142,
+          &quot;median&quot;: 4.912724341454844e-05,
+          &quot;rmse&quot;: 0.005448350397593412,
+          &quot;nmad&quot;: 0.005436200000435924,
+          &quot;p95_abs&quot;: 0.010004743825484852
+        }
+      }
+    },
+    {
+      &quot;i&quot;: 3,
+      &quot;j&quot;: 4,
+      &quot;training&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 1638,
+          &quot;median&quot;: -0.38975000000091065,
+          &quot;rmse&quot;: 0.38998153704628985,
+          &quot;nmad&quot;: 0.004941999997562034,
+          &quot;p95_abs&quot;: 0.398848263888495
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 1638,
+          &quot;median&quot;: 0.0001942728822255102,
+          &quot;rmse&quot;: 0.005086685072942983,
+          &quot;nmad&quot;: 0.004941999997562034,
+          &quot;p95_abs&quot;: 0.010036925652169846
+        }
+      },
+      &quot;holdout&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 410,
+          &quot;median&quot;: -0.39037500000056014,
+          &quot;rmse&quot;: 0.39034758476702525,
+          &quot;nmad&quot;: 0.0047824145841171405,
+          &quot;p95_abs&quot;: 0.3991385416722338
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 410,
+          &quot;median&quot;: -0.00043072711742397907,
+          &quot;rmse&quot;: 0.005080121477992124,
+          &quot;nmad&quot;: 0.0047824145841171405,
+          &quot;p95_abs&quot;: 0.010014060450637218
+        }
+      }
+    },
+    {
+      &quot;i&quot;: 3,
+      &quot;j&quot;: 5,
+      &quot;training&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 480,
+          &quot;median&quot;: -0.0400486111105014,
+          &quot;rmse&quot;: 0.04025831852776176,
+          &quot;nmad&quot;: 0.00497288749951721,
+          &quot;p95_abs&quot;: 0.048328125002137755
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 480,
+          &quot;median&quot;: -2.0823622075699655e-05,
+          &quot;rmse&quot;: 0.005219621401694574,
+          &quot;nmad&quot;: 0.00497288749951721,
+          &quot;p95_abs&quot;: 0.010376726407253886
+        }
+      },
+      &quot;holdout&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 120,
+          &quot;median&quot;: -0.03981944444512031,
+          &quot;rmse&quot;: 0.04013125717406997,
+          &quot;nmad&quot;: 0.005086141658720427,
+          &quot;p95_abs&quot;: 0.046990624999754614
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 120,
+          &quot;median&quot;: 0.00020834304330538678,
+          &quot;rmse&quot;: 0.004988025303535528,
+          &quot;nmad&quot;: 0.005086141658720427,
+          &quot;p95_abs&quot;: 0.008741329161880567
+        }
+      }
+    },
+    {
+      &quot;i&quot;: 4,
+      &quot;j&quot;: 5,
+      &quot;training&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 1638,
+          &quot;median&quot;: 0.34984027777760573,
+          &quot;rmse&quot;: 0.3499552189065732,
+          &quot;nmad&quot;: 0.0047875624987025345,
+          &quot;p95_abs&quot;: 0.3580270833371907
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 1638,
+          &quot;median&quot;: -7.620761710472324e-05,
+          &quot;rmse&quot;: 0.004923726734281497,
+          &quot;nmad&quot;: 0.0047875624987025345,
+          &quot;p95_abs&quot;: 0.009804293557823798
+        }
+      },
+      &quot;holdout&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 410,
+          &quot;median&quot;: 0.35037152777649183,
+          &quot;rmse&quot;: 0.3502174612068668,
+          &quot;nmad&quot;: 0.005044958335021289,
+          &quot;p95_abs&quot;: 0.35776354166636004
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 410,
+          &quot;median&quot;: 0.00045504238178137313,
+          &quot;rmse&quot;: 0.004794846574631958,
+          &quot;nmad&quot;: 0.005044958335021289,
+          &quot;p95_abs&quot;: 0.009115643134560177
+        }
+      }
+    },
+    {
+      &quot;i&quot;: 4,
+      &quot;j&quot;: 6,
+      &quot;training&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 480,
+          &quot;median&quot;: 0.17003125000102592,
+          &quot;rmse&quot;: 0.17010590939813205,
+          &quot;nmad&quot;: 0.004833893747737532,
+          &quot;p95_abs&quot;: 0.17775937499805852
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 480,
+          &quot;median&quot;: 6.820706599808268e-05,
+          &quot;rmse&quot;: 0.0047659110141517105,
+          &quot;nmad&quot;: 0.004833893747737532,
+          &quot;p95_abs&quot;: 0.009226540398070469
+        }
+      },
+      &quot;holdout&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 120,
+          &quot;median&quot;: 0.17079513889332354,
+          &quot;rmse&quot;: 0.1705231357219127,
+          &quot;nmad&quot;: 0.004911112499225461,
+          &quot;p95_abs&quot;: 0.17883125000176517
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 120,
+          &quot;median&quot;: 0.0008320959582956977,
+          &quot;rmse&quot;: 0.005072006483820338,
+          &quot;nmad&quot;: 0.004911112499225461,
+          &quot;p95_abs&quot;: 0.011409873733279107
+        }
+      }
+    },
+    {
+      &quot;i&quot;: 5,
+      &quot;j&quot;: 6,
+      &quot;training&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 1662,
+          &quot;median&quot;: -0.17985763888865414,
+          &quot;rmse&quot;: 0.18004506363946626,
+          &quot;nmad&quot;: 0.004782414584467412,
+          &quot;p95_abs&quot;: 0.18857847223076882
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 1662,
+          &quot;median&quot;: 9.580357102847992e-05,
+          &quot;rmse&quot;: 0.004958362154785762,
+          &quot;nmad&quot;: 0.004782414584467412,
+          &quot;p95_abs&quot;: 0.009869556547581072
+        }
+      },
+      &quot;holdout&quot;: {
+        &quot;before&quot;: {
+          &quot;n&quot;: 384,
+          &quot;median&quot;: -0.1796041666730055,
+          &quot;rmse&quot;: 0.17968358617594068,
+          &quot;nmad&quot;: 0.004859633331941694,
+          &quot;p95_abs&quot;: 0.1875802083374186
+        },
+        &quot;after&quot;: {
+          &quot;n&quot;: 384,
+          &quot;median&quot;: 0.00034927578667712234,
+          &quot;rmse&quot;: 0.004936973205857229,
+          &quot;nmad&quot;: 0.004859633331941694,
+          &quot;p95_abs&quot;: 0.009960099207689982
+        }
+      }
+    }
+  ],
+  &quot;training&quot;: {
+    &quot;before&quot;: {
+      &quot;n&quot;: 10098,
+      &quot;median&quot;: -0.09352083333519978,
+      &quot;rmse&quot;: 0.2687670463765604,
+      &quot;nmad&quot;: 0.3948503562518489,
+      &quot;p95_abs&quot;: 0.3922232638888762
+    },
+    &quot;after&quot;: {
+      &quot;n&quot;: 10098,
+      &quot;median&quot;: 4.184793634207096e-05,
+      &quot;rmse&quot;: 0.005017915706505348,
+      &quot;nmad&quot;: 0.004899965940039996,
+      &quot;p95_abs&quot;: 0.009938387712313639
+    }
+  },
+  &quot;holdout&quot;: {
+    &quot;before&quot;: {
+      &quot;n&quot;: 2526,
+      &quot;median&quot;: -0.09121874999514645,
+      &quot;rmse&quot;: 0.2684009715985511,
+      &quot;nmad&quot;: 0.39149391457460037,
+      &quot;p95_abs&quot;: 0.3926215277763241
+    },
+    &quot;after&quot;: {
+      &quot;n&quot;: 2526,
+      &quot;median&quot;: 0.00010782016076146816,
+      &quot;rmse&quot;: 0.005049833890460025,
+      &quot;nmad&quot;: 0.004952161457480735,
+      &quot;p95_abs&quot;: 0.00998641316040566
+    }
+  },
+  &quot;histogram&quot;: {
+    &quot;edges&quot;: [
+      -0.398281249998921,
+      -0.38832421874894796,
+      -0.37836718749897497,
+      -0.3684101562490019,
+      -0.3584531249990289,
+      -0.3484960937490559,
+      -0.33853906249908283,
+      -0.32858203124910984,
+      -0.3186249999991368,
+      -0.3086679687491638,
+      -0.29871093749919075,
+      -0.2887539062492177,
+      -0.2787968749992447,
+      -0.2688398437492717,
+      -0.2588828124992987,
+      -0.24892578124932563,
+      -0.2389687499993526,
+      -0.2290117187493796,
+      -0.21905468749940657,
+      -0.20909765624943352,
+      -0.1991406249994605,
+      -0.18918359374948748,
+      -0.17922656249951446,
+      -0.16926953124954144,
+      -0.15931249999956842,
+      -0.14935546874959538,
+      -0.13939843749962239,
+      -0.12944140624964934,
+      -0.11948437499967629,
+      -0.1095273437497033,
+      -0.09957031249973025,
+      -0.08961328124975726,
+      -0.07965624999978421,
+      -0.06969921874981116,
+      -0.05974218749983817,
+      -0.049785156249865126,
+      -0.039828124999892134,
+      -0.029871093749919087,
+      -0.01991406249994604,
+      -0.009957031249973047,
+      0.0,
+      0.009957031249972992,
+      0.01991406249994604,
+      0.029871093749919087,
+      0.03982812499989208,
+      0.049785156249865126,
+      0.05974218749983812,
+      0.06969921874981116,
+      0.07965624999978416,
+      0.0896132812497572,
+      0.09957031249973025,
+      0.1095273437497033,
+      0.11948437499967623,
+      0.12944140624964928,
+      0.13939843749962233,
+      0.14935546874959538,
+      0.15931249999956842,
+      0.16926953124954136,
+      0.1792265624995144,
+      0.18918359374948746,
+      0.1991406249994605,
+      0.20909765624943355,
+      0.2190546874994065,
+      0.22901171874937953,
+      0.23896874999935258,
+      0.24892578124932563,
+      0.2588828124992987,
+      0.2688398437492716,
+      0.27879687499924466,
+      0.2887539062492177,
+      0.29871093749919075,
+      0.3086679687491638,
+      0.31862499999913674,
+      0.3285820312491098,
+      0.33853906249908283,
+      0.3484960937490559,
+      0.3584531249990289,
+      0.36841015624900186,
+      0.3783671874989749,
+      0.38832421874894796,
+      0.398281249998921
+    ],
+    &quot;before&quot;: [
+      233,
+      147,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      23,
+      407,
+      348,
+      16,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7,
+      71,
+      61,
+      3,
+      0,
+      1,
+      59,
+      57,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      50,
+      58,
+      8,
+      0,
+      2,
+      45,
+      67,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      153,
+      236,
+      19,
+      1,
+      2,
+      139,
+      254,
+      15,
+      0,
+      0,
+      0
+    ],
+    &quot;after&quot;: [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      56,
+      1187,
+      1208,
+      74,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  &quot;max_shift&quot;: 0.2699577018517576,
+  &quot;max_tilt&quot;: 0.0,
+  &quot;meets_tolerance&quot;: true,
+  &quot;safe_to_apply&quot;: true,
+  &quot;warnings&quot;: [
+    &quot;Relative alignment only: reference swaths define the datum; absolute accuracy is not established.&quot;,
+    &quot;Holdout uses separate spatial blocks of the same surveys, not independent survey control.&quot;
+  ]
+}</pre>
+    <h2>Processing history</h2><pre>[
+  {
+    &quot;id&quot;: 1,
+    &quot;created&quot;: &quot;2026-11-25T21:46:08.517624+00:00&quot;,
+    &quot;action&quot;: &quot;import&quot;,
+    &quot;details&quot;: &quot;{\&quot;source\&quot;: \&quot;/workspace/scratch/5fc264d40e85/validation/release_demo/demo_sources/SYNTHETIC_line_01.las\&quot;, \&quot;sha256\&quot;: \&quot;d83d290985c26d55e2404f72b799c8e16016e35eb841c8252dad0b8b196ce8f1\&quot;, \&quot;swath_ids\&quot;: [1], \&quot;replaced\&quot;: [], \&quot;options\&quot;: {\&quot;declared_crs\&quot;: null, \&quot;z_mode\&quot;: \&quot;auto\&quot;, \&quot;z_offset\&quot;: 0.0, \&quot;split_source\&quot;: false, \&quot;headerless_endian\&quot;: null, \&quot;fau_variant\&quot;: 1, \&quot;override_embedded_crs\&quot;: false, \&quot;swap_xy\&quot;: false, \&quot;identity_confirmed\&quot;: true, \&quot;evidence\&quot;: \&quot;\&quot;}}&quot;
+  },
+  {
+    &quot;id&quot;: 2,
+    &quot;created&quot;: &quot;2026-11-25T21:46:08.609623+00:00&quot;,
+    &quot;action&quot;: &quot;import&quot;,
+    &quot;details&quot;: &quot;{\&quot;source\&quot;: \&quot;/workspace/scratch/5fc264d40e85/validation/release_demo/demo_sources/SYNTHETIC_line_02.las\&quot;, \&quot;sha256\&quot;: \&quot;e9777f0dd673198543f36bb1ee5519f16bfc6f92c4635c5307d19a5539e85476\&quot;, \&quot;swath_ids\&quot;: [2], \&quot;replaced\&quot;: [], \&quot;options\&quot;: {\&quot;declared_crs\&quot;: null, \&quot;z_mode\&quot;: \&quot;auto\&quot;, \&quot;z_offset\&quot;: 0.0, \&quot;split_source\&quot;: false, \&quot;headerless_endian\&quot;: null, \&quot;fau_variant\&quot;: 1, \&quot;override_embedded_crs\&quot;: false, \&quot;swap_xy\&quot;: false, \&quot;identity_confirmed\&quot;: true, \&quot;evidence\&quot;: \&quot;\&quot;}}&quot;
+  },
+  {
+    &quot;id&quot;: 3,
+    &quot;created&quot;: &quot;2026-11-25T21:46:08.697668+00:00&quot;,
+    &quot;action&quot;: &quot;import&quot;,
+    &quot;details&quot;: &quot;{\&quot;source\&quot;: \&quot;/workspace/scratch/5fc264d40e85/validation/release_demo/demo_sources/SYNTHETIC_line_03.las\&quot;, \&quot;sha256\&quot;: \&quot;35b8b8e2431bfa4a29dab6a84bd17cfc36b63a1a1959725e06ee10843d1cdc3c\&quot;, \&quot;swath_ids\&quot;: [3], \&quot;replaced\&quot;: [], \&quot;options\&quot;: {\&quot;declared_crs\&quot;: null, \&quot;z_mode\&quot;: \&quot;auto\&quot;, \&quot;z_offset\&quot;: 0.0, \&quot;split_source\&quot;: false, \&quot;headerless_endian\&quot;: null, \&quot;fau_variant\&quot;: 1, \&quot;override_embedded_crs\&quot;: false, \&quot;swap_xy\&quot;: false, \&quot;identity_confirmed\&quot;: true, \&quot;evidence\&quot;: \&quot;\&quot;}}&quot;
+  },
+  {
+    &quot;id&quot;: 4,
+    &quot;created&quot;: &quot;2026-11-25T21:46:08.813659+00:00&quot;,
+    &quot;action&quot;: &quot;import&quot;,
+    &quot;details&quot;: &quot;{\&quot;source\&quot;: \&quot;/workspace/scratch/5fc264d40e85/validation/release_demo/demo_sources/SYNTHETIC_line_04.las\&quot;, \&quot;sha256\&quot;: \&quot;4f4cc00b91fa762707ad63e930930354263101d5ecdb01b0fe6a8f5fd2919521\&quot;, \&quot;swath_ids\&quot;: [4], \&quot;replaced\&quot;: [], \&quot;options\&quot;: {\&quot;declared_crs\&quot;: null, \&quot;z_mode\&quot;: \&quot;auto\&quot;, \&quot;z_offset\&quot;: 0.0, \&quot;split_source\&quot;: false, \&quot;headerless_endian\&quot;: null, \&quot;fau_variant\&quot;: 1, \&quot;override_embedded_crs\&quot;: false, \&quot;swap_xy\&quot;: false, \&quot;identity_confirmed\&quot;: true, \&quot;evidence\&quot;: \&quot;\&quot;}}&quot;
+  },
+  {
+    &quot;id&quot;: 5,
+    &quot;created&quot;: &quot;2026-11-25T21:46:08.906169+00:00&quot;,
+    &quot;action&quot;: &quot;import&quot;,
+    &quot;details&quot;: &quot;{\&quot;source\&quot;: \&quot;/workspace/scratch/5fc264d40e85/validation/release_demo/demo_sources/SYNTHETIC_line_05.las\&quot;, \&quot;sha256\&quot;: \&quot;eb330137796631cb7abb83c1f7b40d4a63bb925c190a0c3e5b7ba063e584ae78\&quot;, \&quot;swath_ids\&quot;: [5], \&quot;replaced\&quot;: [], \&quot;options\&quot;: {\&quot;declared_crs\&quot;: null, \&quot;z_mode\&quot;: \&quot;auto\&quot;, \&quot;z_offset\&quot;: 0.0, \&quot;split_source\&quot;: false, \&quot;headerless_endian\&quot;: null, \&quot;fau_variant\&quot;: 1, \&quot;override_embedded_crs\&quot;: false, \&quot;swap_xy\&quot;: false, \&quot;identity_confirmed\&quot;: true, \&quot;evidence\&quot;: \&quot;\&quot;}}&quot;
+  },
+  {
+    &quot;id&quot;: 6,
+    &quot;created&quot;: &quot;2026-11-25T21:46:09.000023+00:00&quot;,
+    &quot;action&quot;: &quot;import&quot;,
+    &quot;details&quot;: &quot;{\&quot;source\&quot;: \&quot;/workspace/scratch/5fc264d40e85/validation/release_demo/demo_sources/SYNTHETIC_line_06.las\&quot;, \&quot;sha256\&quot;: \&quot;ffda81b45ab6dfeb50efe32ca9fe14b202a9dca422b5e6375b6540c4bb2fd80e\&quot;, \&quot;swath_ids\&quot;: [6], \&quot;replaced\&quot;: [], \&quot;options\&quot;: {\&quot;declared_crs\&quot;: null, \&quot;z_mode\&quot;: \&quot;auto\&quot;, \&quot;z_offset\&quot;: 0.0, \&quot;split_source\&quot;: false, \&quot;headerless_endian\&quot;: null, \&quot;fau_variant\&quot;: 1, \&quot;override_embedded_crs\&quot;: false, \&quot;swap_xy\&quot;: false, \&quot;identity_confirmed\&quot;: true, \&quot;evidence\&quot;: \&quot;\&quot;}}&quot;
+  },
+  {
+    &quot;id&quot;: 7,
+    &quot;created&quot;: &quot;2026-11-25T21:46:09.003415+00:00&quot;,
+    &quot;action&quot;: &quot;synthetic_demo&quot;,
+    &quot;details&quot;: &quot;{\&quot;seed\&quot;: 8941, \&quot;spacing\&quot;: 0.4}&quot;
+  },
+  {
+    &quot;id&quot;: 8,
+    &quot;created&quot;: &quot;2026-11-25T21:50:01.170391+00:00&quot;,
+    &quot;action&quot;: &quot;create_contact&quot;,
+    &quot;details&quot;: &quot;{\&quot;id\&quot;: \&quot;4398455c-7d63-46bf-8cf1-8a102b6127e6\&quot;, \&quot;sid\&quot;: 2, \&quot;point_index\&quot;: 26159, \&quot;x\&quot;: 400063.8, \&quot;y\&quot;: 5300037.0, \&quot;z\&quot;: -23.744, \&quot;interpretation\&quot;: \&quot;Synthetic pile candidate\&quot;, \&quot;confidence\&quot;: \&quot;Possible\&quot;, \&quot;notes\&quot;: \&quot;Generated feature; not a real archaeological observation.\&quot;, \&quot;reviewer\&quot;: \&quot;Demo\&quot;, \&quot;dimensions\&quot;: \&quot;{}\&quot;, \&quot;created\&quot;: \&quot;2026-11-25T21:50:01.162559+00:00\&quot;, \&quot;view\&quot;: \&quot;{}\&quot;, \&quot;solution_id\&quot;: \&quot;raw\&quot;, \&quot;needs_review\&quot;: 0}&quot;
+  }
+]</pre>
+    <h2>Validation boundaries</h2><p>Observation uncertainty is not inferred from overlap scatter. Empirical local-plane weights are not propagated sensor uncertainty. Synthetic results do not establish real-survey or lake-scale performance. OPALS execution and clean Windows installation require their respective environments.</p></html>

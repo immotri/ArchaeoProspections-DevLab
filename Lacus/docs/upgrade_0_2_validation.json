@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "automated_tests": 40,
+  "failures": 0,
+  "errors": 0,
+  "platform": "Linux/offscreen Qt",
+  "legacy_project_opened": true,
+  "legacy_project_swaths": 6,
+  "full_original_observations_in_both_viewers": 270000,
+  "point_decimation_in_full_mode": false,
+  "native_windows_gl": "not executed",
+  "real_mondsee_data": "not supplied"
+}
