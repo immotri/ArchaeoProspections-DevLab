@@ -1,0 +1,4 @@
+numpy>=1.24,<3
+scipy>=1.10,<2
+# Optional T265 SDK: install a compatible pyrealsense2/librealsense build for your camera/Windows version.
+# Optional sampled fisheye imagery: pip install opencv-python
